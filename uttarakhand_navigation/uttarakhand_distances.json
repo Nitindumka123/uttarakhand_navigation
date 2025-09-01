@@ -1,0 +1,10 @@
+{
+  "cities": ["Dehradun", "Haridwar", "Rishikesh", "Nainital", "Almora", "Haldwani"],
+  "distances": [
+    {"from": "Dehradun", "to": "Haridwar", "distance": 50},
+    {"from": "Haridwar", "to": "Rishikesh", "distance": 20},
+    {"from": "Dehradun", "to": "Rishikesh", "distance": 45},
+    {"from": "Haldwani", "to": "Nainital", "distance": 40},
+    {"from": "Nainital", "to": "Almora", "distance": 65}
+  ]
+}

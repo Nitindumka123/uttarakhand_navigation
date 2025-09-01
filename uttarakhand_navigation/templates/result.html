@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Route Result</title>
+</head>
+<body>
+  <h2>Shortest Route Result</h2>
+  <p>Route: {{ path|join(" → ") }}</p>
+  <p>Total Distance: {{ distance }} km</p>
+
+  <h3>Map</h3>
+  <iframe src="{{ url_for('static', filename='uttarakhand_map.html') }}"
+          width="800" height="500"></iframe>
+
+  <br><br>
+  <a href="/">Search another route</a>
+</body>
+</html>
